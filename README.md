@@ -1,6 +1,6 @@
 # hi, i'm darshan
 
-cs @ university of waterloo, class of 2031. i like building things where correctness matters: storage engines, prediction models, and computer vision that has to keep up with real video.
+cs @ university of waterloo. i like building things where correctness matters: storage engines, prediction models, and computer vision that has to keep up with real video.
 
 [website](https://darshan-vinay-website.vercel.app) · [linkedin](https://linkedin.com/in/darshanvinay) · [email](mailto:darshanvinay08@gmail.com)
 
