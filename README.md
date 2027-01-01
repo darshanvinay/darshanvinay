@@ -18,4 +18,3 @@ cs @ university of waterloo. i like building things where correctness matters: s
 | **[StrideLab](https://github.com/darshanvinay/StrideLab)** | sprint video analysis with pose tracking in the browser | TypeScript, React, MediaPipe |
 
 mostly rust, python and typescript. away from the keyboard: anime, soccer, track and music.
-portal://pair/eyJhZGRyIjp7ImlkIjoiZjlmYmMwN2UzMTE0ODVkMDI0ZTAzNzg0ZDVjNTEzZjdjOGEyNzRlYmRjNTNkNDg3MTgzZGNkN2I5ZWY5NDcyMCIsImFkZHJzIjpbeyJSZWxheSI6Imh0dHBzOi8vdXNlMS0xLnJlbGF5Lm4wLmlyb2gubGluay4vIn0seyJJcCI6IjEwLjAuMC4yMzk6NjExNTMifSx7IklwIjoiOTkuMjMyLjEyNC4xMzY6NjExNTMifSx7IklwIjoiWzI2MDc6ZmVhODo1YTFmOjRhMDA6OjFhNTNdOjYxMTU1In0seyJJcCI6IlsyNjA3OmZlYTg6NWExZjo0YTAwOjNjMjI6YjBlYjo0MmFiOmExYTJdOjYxMTU1In0seyJJcCI6IlsyNjA3OmZlYTg6NWExZjo0YTAwOjlmZjQ6MjgxZDoxYjY4OmM4NjNdOjYxMTU1In1dfSwic2VjcmV0IjpbMTgwLDE1LDk0LDE3MSwyNTAsMTE4LDI0LDgyLDIwNSwxODksMjUyLDEwNiwxMjgsNzksMTUzLDE2M119
